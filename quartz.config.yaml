@@ -1,0 +1,16 @@
+extends: default
+configuration:
+  pageTitle: Models in Biology
+  baseUrl: raysinm.github.io/models-in-biology-notes
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - Homework
+    - quartz.config.yaml
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/raysinm/models-in-biology-notes
