@@ -11,3 +11,7 @@ Lecture notes.
 - [Lecture 5](5.md)
 - [Lecture 6](6.md)
 - [Lecture 7](7.md)
+
+## Tutorials
+
+- [Tutorial notes (PDFs)](Tutorials/index.md)
